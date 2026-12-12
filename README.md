@@ -119,6 +119,7 @@ Every chart here owes a real data table. This is it.
 | [06 Never assume](docs/06-never-assume.md) | [07 Scope lock](docs/07-scope-lock.md) | [08 Practice firewall](docs/08-regulated-practice-firewall.md) |
 | [09 Delegation](docs/09-delegation-and-the-queue.md) | [10 Authentication](docs/10-authentication-between-agents.md) | [11 Two paths](docs/11-two-paths-to-a-roster.md) |
 | [12 Build your own](docs/12-fork-this.md) | [13 Lessons](docs/13-lessons-from-three-builds.md) | [14 The evidence](docs/14-the-evidence.md) |
+| [16 Installing on a Base44 Superagent](docs/16-installing-on-base44-superagents.md) | | |
 
 
 ## THE OTHER SEATS
