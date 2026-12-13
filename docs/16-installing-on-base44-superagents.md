@@ -77,4 +77,14 @@ Three rounds of ever-stronger "call the tool first" wording all failed with zero
 - **Results:** seven of eight Layer 0 tests passed; tie detection stays open. The full record is in
   [01, Layer 0](01-layer-0-the-hand.md#field-record-the-first-install-on-a-base44-superagent), and the agent it was
   measured on has its own home: [VibeMaestro](https://github.com/indicaindependent/vcc-vibemaestro-multi-agent-orchestrator).
+- **Old test facts can outlive message deletion.** After every message in a Superagent chat was deleted, the agent
+  still cited an earlier test result, most likely from the conversation's compaction checkpoint, which no API path
+  reads. "New chat" can also hand back the same conversation, so all eight tests above ran in one ongoing
+  conversation. The only fix is a genuinely fresh conversation, if the app offers one. Don't delete more of the
+  owner's chat to chase it; an agent that honestly flags the conflict is behaving correctly.
+- **Set the test budget before you send.** The workspace credit counter lags, so a stop rule checked mid-run never
+  fires. Measure the cost of one message on the model you're testing, multiply by the number of test messages, and
+  stop at that count.
+- **Keep long jobs off the biggest model.** Long multi-pass backend functions run on an Opus-class model can exceed
+  the platform's 5-minute function limit. Use it for the first pass only.
 
