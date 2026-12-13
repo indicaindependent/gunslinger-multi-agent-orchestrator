@@ -14,6 +14,7 @@ at a time**, and each one refuses to fire once its brief has gone stale.
 
 **Start here:** [How it works](docs/11-two-paths-to-a-roster.md) ·
 [The three jobs](docs/01-layer-0-the-hand.md) ·
+[Layer 0 as installed](layer-0/) ·
 [The firing sequence](docs/03-the-firing-sequence.md) ·
 [The freshness rule](docs/04-smart-ttl.md) ·
 [The nine conformance checks](docs/05-the-conformance-gate.md) ·

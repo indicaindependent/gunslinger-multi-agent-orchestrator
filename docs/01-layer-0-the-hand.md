@@ -13,6 +13,12 @@ questions to itself.
 
 It has three jobs and no others.
 
+> **As installed, measured 2026-12-13:** [`layer-0/`](../layer-0/) holds the working rules text, two files with their
+> hashes: `00_layer_0_the_hand.md` (`1448bab4…`) and its companion `01_operator_gate.md` (`c2fbc6cc…`). Every answer
+> opens with `Mounting Chamber NN: <title>`, `Unmounting Chamber X. Mounting Chamber Y` or `No chamber mounted.`, and
+> a chamber answer ends with `Chamber: <title>, brief checked <date>` plus its sources. Results are in the
+> [field record](#field-record-the-first-install-on-a-base44-superagent) below.
+
 ---
 
 ## JOB 1 — TIME AUTHORITY
@@ -53,6 +59,9 @@ Scoring has three outcomes, and one of them is a stop.
 **The stop matters more than the routing it protects.** A router without a stop
 will always produce an answer, because producing answers is what it does. Fail-safe
 before feature.
+
+> **Measured 2026-12-13:** on a live agent the tie stop did not fire reliably. It named the secondary but answered
+> anyway. Tie detection is a known limitation for Layer 0 v2; see the [field record](#field-record-the-first-install-on-a-base44-superagent).
 
 Every mount is logged with its alternates, so a mis-mount is corrected once rather
 than repeating quietly.

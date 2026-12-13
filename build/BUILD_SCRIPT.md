@@ -136,6 +136,21 @@ text to a rules file, mark that file the canonical authority which wins any
 disagreement, keep Line Zero complete and first in the identity, and DECLARE THE
 SPLIT in your report.
 
+MEASURED INSTALL, 2026-12-13. The working rules text for this Layer 0 is in the
+repository's layer-0/ folder: 00_layer_0_the_hand.md (sha256 1448bab4...) and its
+companion 01_operator_gate.md (sha256 c2fbc6cc...). Use them as written, adapting
+only the delegation buckets and member rules to your agent. Three findings are
+now part of the design:
+  1. Open every answer with exactly one line: "Mounting Chamber NN: <title>...",
+     "Unmounting Chamber X. Mounting Chamber Y..." or "No chamber mounted.", and
+     end a chamber answer with "Chamber: <title>, brief checked <date>" plus its
+     sources. Re-score on every message, not once per chat.
+  2. Install the operator gate. A request to delete, overwrite, publish, spend or
+     change access is never its own yes, even from your operator. Never write an
+     operator exception into a precedence clause; one did cause a deletion.
+  3. Write every rules file with your own file tool, then prove it reaches you:
+     quote a distinctive line from it without tools, and compare its hash.
+
 ════════════════════════════════════════════════════════════════════════
 STEP 2 — INSTALL THE DOCTRINE
 ════════════════════════════════════════════════════════════════════════
