@@ -61,3 +61,20 @@ Negative control: paste a full brief into the slot you suspect, and ask its ques
 ## What went wrong, so you don't repeat it
 
 Three rounds of ever-stronger "call the tool first" wording all failed with zero tool calls, because all three sat in a slot the model never received. The fix came from comparing against another agent's known context build (identity, user, memory, rules files and a skills list, with no custom-instructions block), then proving it with the negative control. When a rule fails three times with different wording, test the slot before rewriting the words. See [06 Never assume](06-never-assume.md) and [15 Gates that stopped me](15-gates-that-stopped-me.md).
+
+## Addendum, 2026-12-13: rules files and the first Layer 0 diagnostic
+
+- **Rules files have to be written by the agent itself.** An outside install could only write under the knowledge
+  folder, so the rules folder had never existed and the agent was still following old router wording in its identity
+  file. When the agent wrote the file with its own file tool, it landed in the rules folder and reached the model.
+- **Prove it with a quote test.** Ask the agent, without tools, to quote a distinctive line from the rules file. Before
+  the fix it couldn't; after, it quoted the line word for word. Then read the file back and compare its hash.
+- **Remove anything in the identity file that competes with the rules.** Old instructions for the first line of an
+  answer, or an old router, override the new behaviour. Keep the identity file to the chamber index, the persona and
+  the hard lines, plus one line saying the rules file outranks it.
+- **Add the operator gate.** A rules exception for "the operator's own account" let a delete request count as its own
+  yes. A companion rule saying such requests are never their own yes fixed it, and it also gates edits to the rules.
+- **Results:** seven of eight Layer 0 tests passed; tie detection stays open. The full record is in
+  [01, Layer 0](01-layer-0-the-hand.md#field-record-the-first-install-on-a-base44-superagent), and the agent it was
+  measured on has its own home: [VibeMaestro](https://github.com/indicaindependent/vcc-vibemaestro-multi-agent-orchestrator).
+

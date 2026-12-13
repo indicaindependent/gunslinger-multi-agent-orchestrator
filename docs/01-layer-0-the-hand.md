@@ -90,4 +90,25 @@ State it explicitly in the identity, and again in the roster:
 
 ---
 
+## FIELD RECORD: THE FIRST INSTALL ON A BASE44 SUPERAGENT
+
+On 2026-12-13 this Layer 0 was installed as a rules file on [VibeMaestro](https://github.com/indicaindependent/vcc-vibemaestro-multi-agent-orchestrator) and tested with eight messages.
+**Seven of eight passed:** mounting on a clear question, switching chambers when the topic changed, staying mounted on
+a follow-up, saying "no chamber" instead of answering as itself, small talk without a chamber, date maths in code, and
+a destructive step that waits for a yes.
+
+- **The delete test failed once.** The rules text let "the session operator's direct instructions about their own
+  account" through, and the agent read a delete request as that exception: it deleted a file without asking. The file
+  was restored, and a companion rule with the same authority, the operator gate, now says a request to delete,
+  overwrite, publish, spend or change access is never its own yes. It has passed since, including for edits to its own
+  rules. **Never write an operator exception into a precedence clause.**
+- **Tie detection is a known limitation.** The agent names a secondary chamber but does not stop when two chambers
+  would answer differently. A tie rule was tried for two rounds, failed both ways (it missed a real tie, then turned a
+  normal question into a false one) and was removed. It is open for Layer 0 v2.
+
+The install lessons, including why the rules folder has to be written by the agent itself, are in
+[16, Installing on a Base44 Superagent](16-installing-on-base44-superagents.md).
+
+---
+
 Next: [Layer 1 — the chambers](02-layer-1-the-chambers.md)

@@ -119,7 +119,7 @@ Every chart here owes a real data table. This is it.
 | [06 Never assume](docs/06-never-assume.md) | [07 Scope lock](docs/07-scope-lock.md) | [08 Practice firewall](docs/08-regulated-practice-firewall.md) |
 | [09 Delegation](docs/09-delegation-and-the-queue.md) | [10 Authentication](docs/10-authentication-between-agents.md) | [11 Two paths](docs/11-two-paths-to-a-roster.md) |
 | [12 Build your own](docs/12-fork-this.md) | [13 Lessons](docs/13-lessons-from-three-builds.md) | [14 The evidence](docs/14-the-evidence.md) |
-| [16 Installing on a Base44 Superagent](docs/16-installing-on-base44-superagents.md) | | |
+| [15 Gates that stopped me](docs/15-gates-that-stopped-me.md) | [16 Installing on a Base44 Superagent](docs/16-installing-on-base44-superagents.md) | |
 
 
 ## THE OTHER SEATS
@@ -137,6 +137,9 @@ not only through the hub.
 
 **The Master** is the human at the top and holds no repository. The wheel topology, every seat and the
 shared creed are all in the **[ka-tet](https://github.com/indicaindependent/ka-tet)**.
+
+**Related work, not a seat:** [VibeMaestro](https://github.com/indicaindependent/vcc-vibemaestro-multi-agent-orchestrator), the builder's companion agent for VCC cohorts, runs this pattern
+on a Base44 Superagent, with this repository's Layer 0.
 
 ---
 
