@@ -2,7 +2,7 @@
 
 ### A Multi-Agent Orchestrator · the one with the big irons and the sandalwood grips
 
-<img src="assets/avatar-gunslinger.jpg" alt="The Gunslinger: a weathered figure in a long coat holding two large revolvers with pale sandalwood grips, a twenty-four segment cylinder wheel behind him" width="230" align="right" />
+<img src="assets/avatar-gunslinger.png" alt="The Gunslinger: ka-tet seat portrait in the set's flat illustrated style" width="230" align="right" />
 
 A member repository of the **[ka-tet](https://github.com/indicaindependent/ka-tet)**, and the open
 **reference architecture for a Multi-Agent Orchestrator**: one orchestrator that routes work across
