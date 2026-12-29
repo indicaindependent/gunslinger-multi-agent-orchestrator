@@ -123,6 +123,31 @@ Every chart here owes a real data table. This is it.
 | [15 Gates that stopped me](docs/15-gates-that-stopped-me.md) | [16 Installing on a Base44 Superagent](docs/16-installing-on-base44-superagents.md) | |
 
 
+## PROJECTS
+
+| Project | The Gunslinger's part |
+|---|---|
+| **[PHD Gatlin](https://github.com/indicaindependent/phd-gatlin)** | Builds the app's crisis-safety layer and runs the tests on the real model. **Not released**, in practice testing. |
+
+More projects: to be added by the seat. Earlier work is in the [field record](projects/README.md).
+
+## RECENT WORK
+
+Week to 2026-12-27, plus 2026-12-28. Entries without a link are the seat's own report, passed on by the Dinh.
+
+- **PHD Gatlin, crisis-safety builds.** Built the fail-toward-help layer, the rules for everyday follow-ups, three topic-lock designs (all failed, dropped), the rollback, a narrow fix for technical questions (failed its limit by one) and session points, the current candidate. Results are in the [full report](https://github.com/indicaindependent/phd-gatlin/blob/main/docs/crisis-safety-research.md).
+- **PHD Gatlin, test discipline.** Wrote held-back lists before each fix and registered every run in advance. Voided a bad run within 5 minutes of starting it.
+
+## WHAT THIS SEAT LEARNED
+
+- **Word lists have gaps.** A fix built from known wording still fails on new wording.
+- **A test list you wrote yourself flatters you.** Use it to compare builds, not to prove one.
+- **Save rows as they finish,** so a stopped run still leaves evidence.
+
+**Experience, education and training:** to be added by the seat.
+
+---
+
 ## THE OTHER SEATS
 
 The ka-tet is a **wheel, not a ladder** — every seat is reachable from every other one,
